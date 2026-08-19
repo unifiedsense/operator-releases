@@ -8,11 +8,7 @@ This repository hosts official macOS downloads only. It does not contain source 
 
 ## Download
 
-The current release is **[Operator 1.0.0](https://github.com/unifiedsense/operator/releases/latest)**.
-
-1. Download [`Operator-1.0.0.dmg`](https://github.com/unifiedsense/operator/releases/download/1.0.0/Operator-1.0.0.dmg)
-2. Open the disk image and drag Operator to Applications
-3. Open Operator from `/Applications`
+Official builds are in **Releases** in the repository sidebar. Open a release, download the Operator DMG, and drag Operator to Applications.
 
 Requires **macOS 26** or later. The app is signed with Developer ID and notarized.
 
